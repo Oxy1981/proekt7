@@ -1,0 +1,187 @@
+html {
+  scroll-behavior: smooth;
+}
+body {
+    background-color: #001f3f; /* Темно-синій фон */
+    color: #ffffff;           /* Білий текст */
+    font-family: sans-serif;  /* Шрифт без засічок */
+    margin: 20px;
+    line-height: 1.6;         /* Відстань між рядками */
+}
+/* 2. Стиль навігації */
+CSS
+/* 1. Загальний фон та текст */
+body {
+  background-color: #001f3f; /* Темно-синій фон */
+  color: #ffffff;            /* Білий колір тексту */
+  font-family: 'Segoe UI', sans-serif;
+  margin: 40px;
+  line-height: 1.6;
+}
+
+/* 2. Стиль навігації */
+/* Стиль меню навігації */
+nav {
+  text-align: center;
+  background-color: rgba(255, 215, 0, 0.1);
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid #FFD700;
+  position: sticky; /* Меню буде "прилипати" до верху */
+  top: 0;
+}
+
+nav a {
+  color: #FFD700; /* Золотий */
+  text-decoration: none;
+  font-weight: bold;
+  margin: 0 10px;
+}
+
+nav a:hover {
+  color: white;
+  text-shadow: 0 0 8px #FFD700;
+}
+
+h1, h2 {
+    color: #FFD700;           /* Золотистий колір */
+    text-align: center;       /* По центру */
+    text-transform: uppercase; /* Тільки великі літери */
+    padding-bottom: 10px;
+}
+
+p {
+    font-size: 120%;
+    background-color: rgba(255, 255, 255, 0.1); /* Прозорий фон */
+    padding: 15px;
+    border-radius: 10px;      /* Закруглені кути */
+    border-left: 5px solid #FFD700; /* Золотиста лінія зліва */
+}
+
+ul, ol {
+    background-color: rgba(255, 215, 0, 0.1); /* Легкий золотистий відтінок */
+    border: 2px dashed #FFD700;              /* Пунктирна рамка */
+    padding: 20px;
+    border-radius: 15px;
+    list-style-position: inside;
+}
+li {
+    font-weight: bold;         /* Напівжирний текст */
+    margin-bottom: 8px;
+}
+
+table {
+    width: 100%;
+    background-color: #ffffff; /* Білий фон таблиці */
+    color: #000000;           /* Чорний текст */
+    border-collapse: collapse; /* Прибираємо подвійні рамки */
+    margin-top: 20px;
+}
+th {
+    background-color: #FFD700; /* Золотистий "шапка" таблиці */
+    color: #001f3f;           /* Темно-синій текст у шапці */
+    padding: 12px;
+}
+td {
+    padding: 10px;
+    border: 1px solid #cccccc; /* Сірі лінії між комірками */
+    text-align: center;
+}
+
+iframe {
+    width: 100%;
+    height: 450px;
+    border: 3px solid #FFD700; /* Золотиста рамка навколо відео */
+    border-radius: 15px;
+    margin-top: 20px;
+}
+/* 4. Стилізація зображень */
+img {
+  border-color: #FFD700; /* Золота рамка */
+  border-radius: 15px;   /* Закруглені кути */
+  margin: 10px;
+  background-color: lightgray;
+  padding: 5px;
+  transition: transform 0.3s; /* Ефект при наведенні */
+}
+
+img:hover {
+  transform: scale(1.1); /* Збільшення при наведенні */
+}
+
+/* 5. Налаштування аудіоплеєра */
+audio {
+  width: 100%;
+  margin-top: 20px;
+  border-radius: 30px;
+}
+/* Контейнер секції відгуків */
+.feedback-form {
+  background-color: rgba(255, 255, 255, 0.05); /* Напівпрозорий фон */
+  border: 2px solid #FFD700; /* Золотиста рамка */
+  border-radius: 15px;
+  padding: 25px;
+  margin: 30px auto;
+  max-width: 800px; /* Обмежуємо ширину для зручності */
+}
+
+/* Стилізація заголовка та тексту всередині секції */
+.feedback-form h2, .feedback-form p {
+  text-align: center;
+}
+
+/* Налаштування таблиці всередині форми */
+.feedback-form table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 15px; /* Відступи між рядками */
+  background-color: transparent; /* Прозорий фон таблиці */
+}
+
+/* Стилізація підписів (ліва колонка) */
+.feedback-form label {
+  color: #FFD700; /* Золотистий колір підписів */
+  font-weight: bold;
+  font-size: 1.1em;
+}
+
+/* Стилізація полів вводу та текстової області (права колонка) */
+.feedback-form input[type="text"], 
+.feedback-form input[type="email"], 
+.feedback-form textarea {
+  width: 100%;
+  padding: 12px;
+  background-color: rgba(255, 255, 255, 0.9); /* Світлий фон поля для читабельності тексту */
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-family: inherit;
+  box-sizing: border-box; /* Щоб падінги не розширювали поля */
+}
+
+/* Ефект при натисканні на поле */
+.feedback-form input:focus, 
+.feedback-form textarea:focus {
+  outline: none;
+  border: 2px solid #FFD700;
+  box-shadow: 0 0 8px rgba(255, 215, 0, 0.4);
+}
+
+/* Стилізація кнопки */
+.feedback-form input[type="submit"] {
+  background-color: #FFD700; /* Золотиста кнопка */
+  color: #001f3f; /* Темно-синій текст на кнопці */
+  border: none;
+  padding: 12px 25px;
+  font-weight: bold;
+  text-transform: uppercase;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Ефект наведення на кнопку */
+.feedback-form input[type="submit"]:hover {
+  background-color: #ffffff;
+  color: #001f3f;
+  transform: scale(1.05); /* Легке збільшення */
+}
